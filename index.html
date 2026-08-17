@@ -1,0 +1,957 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Shree Govinda Dahi Handi Mandal | Kolhapur, Maharashtra</title>
+  <meta name="description" content="Official website of Shree Govinda Dahi Handi Mandal, Kolhapur. Celebrating Maharashtra's spirit of teamwork, tradition and community through Dahi Handi 2026.">
+  <meta name="keywords" content="Dahi Handi 2026, Govinda Pathak, Kolhapur Dahi Handi, Maharashtra Festival, Shree Govinda Mandal, Govinda Pyramid">
+  
+  <!-- Open Graph / Social Media -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Shree Govinda Dahi Handi Mandal — Tradition. Teamwork. Celebration.">
+  <meta property="og:description" content="Experience Maharashtra's iconic Dahi Handi celebration with 25+ Govinda Pathaks in Kolhapur. August 27, 2026.">
+  <meta property="og:image" content="assets/hero.png">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       Header Navigation
+       ========================================================================== -->
+  <header class="header">
+    <div class="container">
+      <nav class="navbar" aria-label="Main Navigation">
+        <!-- Logo -->
+        <a href="#hero" class="brand-logo" id="navBrandLogo">
+          <div class="brand-logo-icon" aria-hidden="true">
+            <!-- Minimal Matki + Govinda Silhouette SVG -->
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2C9 2 7 3.5 7 5.5C7 6.2 7.4 6.8 8 7.3C5.5 8.5 4 10.8 4 14C4 18.4 7.6 22 12 22C16.4 22 20 18.4 20 14C20 10.8 18.5 8.5 16 7.3C16.6 6.8 17 6.2 17 5.5C17 3.5 15 2 12 2Z"></path>
+              <path d="M10 2L14 2" stroke-width="2.5"></path>
+              <path d="M12 11V15"></path>
+              <path d="M10 13H14"></path>
+            </svg>
+          </div>
+          <div class="brand-title-group">
+            <span class="brand-name">Shree Govinda</span>
+            <span class="brand-tagline-sub">Dahi Handi Mandal • Kolhapur</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <ul class="nav-menu">
+          <li><a href="#hero" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#experience" class="nav-link">Dahi Handi</a></li>
+          <li><a href="#live-event" class="nav-link">Events</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#teams" class="nav-link">Team</a></li>
+          <li><a href="#sponsors" class="nav-link">Sponsors</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <!-- Right CTA Action -->
+        <div class="nav-actions">
+          <button class="btn btn-outline btn-sm trigger-join-modal" data-role="Govinda" id="navJoinCta">
+            Join Our Mandal
+          </button>
+          <button class="mobile-toggle" id="mobileToggle" aria-label="Open menu">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-drawer-overlay" id="mobileDrawerOverlay"></div>
+  <div class="mobile-drawer" id="mobileDrawer">
+    <div class="mobile-drawer-header">
+      <span class="brand-name">Shree Govinda Mandal</span>
+      <button class="modal-close" id="mobileDrawerClose" aria-label="Close menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <ul class="mobile-nav-list">
+      <li><a href="#hero" class="mobile-nav-link active">Home</a></li>
+      <li><a href="#about" class="mobile-nav-link">About Us</a></li>
+      <li><a href="#experience" class="mobile-nav-link">Dahi Handi Experience</a></li>
+      <li><a href="#live-event" class="mobile-nav-link">Live Event Status</a></li>
+      <li><a href="#gallery" class="mobile-nav-link">Photo Gallery</a></li>
+      <li><a href="#teams" class="mobile-nav-link">Govinda Pathaks</a></li>
+      <li><a href="#sponsors" class="mobile-nav-link">Our Partners</a></li>
+      <li><a href="#contact" class="mobile-nav-link">Contact Us</a></li>
+    </ul>
+    <div style="margin-top: auto; padding-top: 1.5rem;">
+      <button class="btn btn-primary btn-lg trigger-join-modal" style="width: 100%;" data-role="Govinda">
+        Join Our Mandal
+      </button>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       Hero Section
+       ========================================================================== -->
+  <section class="hero-section" id="hero">
+    <div class="bg-motif-ring"></div>
+    <div class="container">
+      <div class="hero-grid">
+        <!-- Content -->
+        <div class="hero-content">
+          <div class="eyebrow">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/>
+            </svg>
+            Dahi Handi 2026
+          </div>
+          <h1 class="hero-title">
+            Together, We <span>Rise Higher.</span>
+          </h1>
+          <p class="hero-description">
+            Celebrating Maharashtra's spirit of teamwork, tradition and community through the timeless celebration of Dahi Handi.
+          </p>
+          <div class="hero-actions">
+            <button class="btn btn-primary btn-lg trigger-join-modal" data-role="Govinda" id="heroBtnJoin">
+              Join the Celebration
+            </button>
+            <a href="#experience" class="btn btn-secondary btn-lg" id="heroBtnExplore">
+              Explore Our Mandal
+            </a>
+          </div>
+        </div>
+
+        <!-- Visual Image Container -->
+        <div class="hero-visual">
+          <div class="hero-image-wrapper">
+            <img src="assets/hero.png" alt="Govinda Human Pyramid reaching towards decorated Dahi Handi Matki in Kolhapur">
+            <div class="hero-badge-overlay">
+              <div class="hero-badge-info">
+                <div class="hero-badge-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                  </svg>
+                </div>
+                <div class="hero-badge-text">
+                  <h4>Grand Celebration Prize</h4>
+                  <p>₹5,00,000+ Prize Pool • August 27, 2026</p>
+                </div>
+              </div>
+              <span class="status-badge ready">Official Event</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Event Information Specs Bar
+       ========================================================================== -->
+  <section class="event-info-section" id="event-info">
+    <div class="container">
+      <div class="specs-grid">
+        <div class="spec-item">
+          <span class="spec-label">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+              <line x1="16" y1="2" x2="16" y2="6"/>
+              <line x1="8" y1="2" x2="8" y2="6"/>
+              <line x1="3" y1="10" x2="21" y2="10"/>
+            </svg>
+            Date
+          </span>
+          <span class="spec-value">August 27, 2026</span>
+        </div>
+
+        <div class="spec-item">
+          <span class="spec-label">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+            Location
+          </span>
+          <span class="spec-value">Kolhapur, MH</span>
+        </div>
+
+        <div class="spec-item">
+          <span class="spec-label">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"/>
+              <polyline points="12 6 12 12 16 14"/>
+            </svg>
+            Time
+          </span>
+          <span class="spec-value">4:00 PM Onwards</span>
+        </div>
+
+        <div class="spec-item">
+          <span class="spec-label">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+              <circle cx="9" cy="7" r="4"/>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+            </svg>
+            Teams
+          </span>
+          <span class="spec-value">25+ Pathaks</span>
+        </div>
+
+        <div class="spec-item">
+          <span class="spec-label">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M12 6v12M15 9.5H9.5a2.5 2.5 0 0 0 0 5H15"/>
+            </svg>
+            Prize Pool
+          </span>
+          <span class="spec-value spec-highlight">₹5,00,000+</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       About the Mandal ("More Than a Celebration")
+       ========================================================================== -->
+  <section class="section-padding" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <!-- Visual Card -->
+        <div class="about-image-card">
+          <img src="https://images.unsplash.com/photo-1532629345422-7515f3d16bb0?auto=format&fit=crop&w=1000&q=80" alt="Mandal Volunteers & Youth Team in Kolhapur">
+          <div style="padding: 1.5rem; background-color: var(--bg-surface);">
+            <h4 style="font-size: 1.125rem; font-weight:700; color:var(--text-primary); margin-bottom: 0.25rem;">Built on Unity & Service</h4>
+            <p style="font-size: 0.875rem; color:var(--text-muted);">Empowering youth through cultural sports, community welfare, and discipline.</p>
+          </div>
+        </div>
+
+        <!-- Content -->
+        <div>
+          <div class="eyebrow">About Our Organization</div>
+          <h2 class="section-title">More Than a Celebration</h2>
+          <p class="section-subtitle" style="margin-bottom: 1.5rem;">
+            Shree Govinda Dahi Handi Mandal was founded with a unified mission: to preserve Maharashtra's glorious cultural heritage while fostering discipline, physical fitness, and social responsibility among youth.
+          </p>
+
+          <!-- Key Pillars -->
+          <div class="pillars-list">
+            <div class="pillar-item">
+              <span class="pillar-icon">✓</span>
+              Community First
+            </div>
+            <div class="pillar-item">
+              <span class="pillar-icon">✓</span>
+              Youth Empowerment
+            </div>
+            <div class="pillar-item">
+              <span class="pillar-icon">✓</span>
+              Teamwork & Safety
+            </div>
+            <div class="pillar-item">
+              <span class="pillar-icon">✓</span>
+              Maharashtrian Culture
+            </div>
+            <div class="pillar-item">
+              <span class="pillar-icon">✓</span>
+              Social Responsibility
+            </div>
+            <div class="pillar-item">
+              <span class="pillar-icon">✓</span>
+              Timeless Tradition
+            </div>
+          </div>
+
+          <!-- Stats Grid -->
+          <div class="stats-grid">
+            <div class="stat-box">
+              <div class="stat-number" data-counter="10" data-suffix="+">0</div>
+              <div class="stat-label">Years of Excellence</div>
+              <div class="stat-desc">Organizing safe & grand events</div>
+            </div>
+
+            <div class="stat-box">
+              <div class="stat-number" data-counter="500" data-suffix="+">0</div>
+              <div class="stat-label">Volunteers</div>
+              <div class="stat-desc">Dedicated civic leadership</div>
+            </div>
+
+            <div class="stat-box">
+              <div class="stat-number" data-counter="25" data-suffix="+">0</div>
+              <div class="stat-label">Govinda Teams</div>
+              <div class="stat-desc">Pathaks participating annually</div>
+            </div>
+
+            <div class="stat-box">
+              <div class="stat-number" data-counter="50" data-suffix="K+">0</div>
+              <div class="stat-label">Community Members</div>
+              <div class="stat-desc">Cheering & supporting together</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Dahi Handi Experience Timeline
+       ========================================================================== -->
+  <section class="section-padding" id="experience" style="background-color: var(--bg-surface-subtle);">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">Event Journey</div>
+        <h2 class="section-title">The Spirit Behind Every Handi</h2>
+        <p class="section-subtitle">A step-by-step glimpse into how our Govinda Pathaks train, coordinate, and achieve victory.</p>
+      </div>
+
+      <div class="timeline-container">
+        <div class="timeline-line"></div>
+
+        <!-- Step 1 -->
+        <div class="timeline-step">
+          <div class="timeline-content">
+            <div class="timeline-card">
+              <div class="timeline-tag">01 — Preparation</div>
+              <h3 class="timeline-title">Rigorous Physical Training</h3>
+              <p class="timeline-desc">Govinda Pathaks train for weeks in advance, building endurance, balance, and trust across multi-tier human pyramid formations.</p>
+            </div>
+          </div>
+          <div class="timeline-node-center">01</div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="timeline-step">
+          <div class="timeline-content">
+            <div class="timeline-card">
+              <div class="timeline-tag">02 — Arrival</div>
+              <h3 class="timeline-title">Grand Entry of Pathaks</h3>
+              <p class="timeline-desc">Over 25 Govinda teams arrive at Kolhapur's central venue amidst traditional Dhol-Tasha beats and vibrant orange flags.</p>
+            </div>
+          </div>
+          <div class="timeline-node-center">02</div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="timeline-step">
+          <div class="timeline-content">
+            <div class="timeline-card">
+              <div class="timeline-tag">03 — The Pyramid</div>
+              <h3 class="timeline-title">Building the Human Tower</h3>
+              <p class="timeline-desc">Layer by layer, Govindas lock shoulders to form a stable 5 to 8 tier human pyramid with incredible precision and safety harness oversight.</p>
+            </div>
+          </div>
+          <div class="timeline-node-center">03</div>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="timeline-step">
+          <div class="timeline-content">
+            <div class="timeline-card">
+              <div class="timeline-tag">04 — The Break</div>
+              <h3 class="timeline-title">Reaching the Matki</h3>
+              <p class="timeline-desc">The youngest and most agile Govinda reaches the peak, breaking the decorated earthen matki suspended 35+ feet in the air.</p>
+            </div>
+          </div>
+          <div class="timeline-node-center">04</div>
+        </div>
+
+        <!-- Step 5 -->
+        <div class="timeline-step">
+          <div class="timeline-content">
+            <div class="timeline-card">
+              <div class="timeline-tag">05 — Celebration</div>
+              <h3 class="timeline-title">Community Jubilation</h3>
+              <p class="timeline-desc">Cheers, saffron gulal, music and prizes erupt as the entire community honors the winning team's sportsmanship and unity.</p>
+            </div>
+          </div>
+          <div class="timeline-node-center">05</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Live Event Dashboard Section
+       ========================================================================== -->
+  <section class="section-padding live-section" id="live-event">
+    <div class="container">
+      <div class="live-card">
+        <div class="live-header">
+          <div>
+            <div class="live-badge-group">
+              <span class="live-pulse-badge">
+                <span class="pulse-dot"></span>
+                LIVE DASHBOARD
+              </span>
+              <span style="font-size: 0.8125rem; color: #94A3B8;">Event Day Tracker</span>
+            </div>
+            <h2 style="font-family: var(--font-display); font-size: 1.875rem; font-weight: 700; margin-top: 0.5rem; color: #FFFFFF;">
+              Dahi Handi 2026 Real-time Status
+            </h2>
+          </div>
+
+          <div style="font-size: 0.875rem; color: #94A3B8;">
+            Venue: <strong style="color:#FFFFFF;">Central Square, Kolhapur</strong>
+          </div>
+        </div>
+
+        <!-- Metrics -->
+        <div class="live-metrics-grid">
+          <div class="live-metric-box">
+            <div class="live-metric-label">Govinda Pathaks Registered</div>
+            <div class="live-metric-value" id="liveRegisteredCount">24 / 25</div>
+          </div>
+
+          <div class="live-metric-box">
+            <div class="live-metric-label">Handis Completed</div>
+            <div class="live-metric-value" style="color: #FDBA74;" id="liveHandisCount">8</div>
+          </div>
+
+          <div class="live-metric-box">
+            <div class="live-metric-label">Current Prize Pool Status</div>
+            <div class="live-metric-value" style="color: #4ADE80;">₹5,00,000</div>
+          </div>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="live-progress-container">
+          <div class="live-progress-header">
+            <span>Event Progress (Handis Completed)</span>
+            <strong id="liveProgressText" style="color: #FDBA74;">67% (8/12)</strong>
+          </div>
+          <div class="live-progress-bar-bg">
+            <div class="live-progress-fill" id="liveProgressBar" style="width: 67%;"></div>
+          </div>
+        </div>
+
+        <!-- Simulation Interactive Controls -->
+        <div class="live-sim-controls">
+          <button class="btn btn-primary btn-sm" id="simBreakBtn">
+            ⚡ Simulate Handi Break
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Govinda Teams Table Section
+       ========================================================================== -->
+  <section class="section-padding" id="teams">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">Participating Pathaks</div>
+        <h2 class="section-title">Our Govinda Teams</h2>
+        <p class="section-subtitle">Verified Govinda Pathaks competing in Dahi Handi 2026 across Kolhapur and Maharashtra.</p>
+      </div>
+
+      <!-- Controls -->
+      <div class="table-controls">
+        <div class="search-box">
+          <svg class="search-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="text" class="search-input" id="pathakSearchInput" placeholder="Search team by name or area...">
+        </div>
+
+        <div class="filter-pills">
+          <button class="filter-pill pathak-filter-pill active" data-filter="all">All Pathaks</button>
+          <button class="filter-pill pathak-filter-pill" data-filter="champion">Champions</button>
+          <button class="filter-pill pathak-filter-pill" data-filter="tier1">Tier 1 Pathaks</button>
+          <button class="filter-pill pathak-filter-pill" data-filter="ready">Ready Teams</button>
+        </div>
+      </div>
+
+      <!-- SaaS Table -->
+      <div class="table-wrapper">
+        <table class="teams-table" id="govindaTeamsTable">
+          <thead>
+            <tr>
+              <th>Team Name</th>
+              <th>Area / City</th>
+              <th>Members</th>
+              <th>Status</th>
+              <th>Category Rank</th>
+            </tr>
+          </thead>
+          <tbody id="teamsTableBody">
+            <!-- Dynamic rows rendered by script.js -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Gallery Section (Asymmetric Modern Grid & Lightbox)
+       ========================================================================== -->
+  <section class="section-padding" id="gallery" style="background-color: var(--bg-surface-subtle);">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">Visual Gallery</div>
+        <h2 class="section-title">Moments That Bring Us Together</h2>
+        <p class="section-subtitle">Capturing the energy, passion, and spirit of community across our celebrations.</p>
+      </div>
+
+      <!-- Gallery Filter Pills -->
+      <div class="filter-pills" style="justify-content: center; margin-bottom: 2rem;">
+        <button class="filter-pill gallery-filter-pill active" data-gallery-filter="all">All Photos</button>
+        <button class="filter-pill gallery-filter-pill" data-gallery-filter="pyramids">Pyramids</button>
+        <button class="filter-pill gallery-filter-pill" data-gallery-filter="celebrations">Celebration</button>
+        <button class="filter-pill gallery-filter-pill" data-gallery-filter="volunteers">Volunteers</button>
+      </div>
+
+      <!-- Grid -->
+      <div class="gallery-grid">
+        <!-- Item 1 (Span 2) -->
+        <div class="gallery-item span-2 row-2" data-category="pyramids" data-caption="Grand 7-Tier Govinda Pyramid in Kolhapur Central" data-tag="Pyramids">
+          <img src="assets/hero.png" alt="7 Tier Govinda Pyramid">
+          <div class="gallery-overlay">
+            <span class="gallery-tag">Pyramids</span>
+            <div class="gallery-caption">Grand 7-Tier Govinda Pyramid</div>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="gallery-item" data-category="celebrations" data-caption="Festive Gulal & Dhol-Tasha Celebrations" data-tag="Celebration">
+          <img src="https://images.unsplash.com/photo-1514222709107-a180c68d72b4?auto=format&fit=crop&w=600&q=80" alt="Crowd Celebration Dahi Handi">
+          <div class="gallery-overlay">
+            <span class="gallery-tag">Celebration</span>
+            <div class="gallery-caption">Gulal & Dhol Tasha</div>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="gallery-item" data-category="volunteers" data-caption="Youth Mandal Volunteers Organizing Safety Lines" data-tag="Volunteers">
+          <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=600&q=80" alt="Mandal Volunteers">
+          <div class="gallery-overlay">
+            <span class="gallery-tag">Volunteers</span>
+            <div class="gallery-caption">Safety Line Management</div>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="gallery-item" data-category="pyramids" data-caption="Govinda Reaching the Decorated Earthen Matki" data-tag="Pyramids">
+          <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=600&q=80" alt="Matki Break Action">
+          <div class="gallery-overlay">
+            <span class="gallery-tag">Pyramids</span>
+            <div class="gallery-caption">Reaching the Matki Peak</div>
+          </div>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="gallery-item span-2" data-category="celebrations" data-caption="Over 50,000 Spectators Gathering at Central Square" data-tag="Celebration">
+          <img src="https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?auto=format&fit=crop&w=1000&q=80" alt="Crowd Gathering Dahi Handi">
+          <div class="gallery-overlay">
+            <span class="gallery-tag">Celebration</span>
+            <div class="gallery-caption">50K+ Community Members</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox-modal" id="lightboxModal">
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lightboxClose">&times;</button>
+      <img src="" alt="Enlarged View" class="lightbox-img" id="lightboxImg">
+      <div class="lightbox-footer">
+        <div>
+          <div style="font-size:0.75rem; color:#FDBA74; text-transform:uppercase; font-weight:700;" id="lightboxTag">Gallery</div>
+          <div style="font-size:1.0625rem; font-weight:600; color:#FFFFFF;" id="lightboxCaption">Photo Caption</div>
+        </div>
+        <span style="font-size:0.8125rem; color:#94A3B8;">Shree Govinda Mandal</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       Community & Social Work Section
+       ========================================================================== -->
+  <section class="section-padding" id="social-work">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">Social Responsibility</div>
+        <h2 class="section-title">Celebration With Purpose</h2>
+        <p class="section-subtitle">Beyond the festival, our mandal actively works 365 days a year to support local healthcare, education, and environmental initiatives.</p>
+      </div>
+
+      <div class="community-grid">
+        <!-- Card 1 -->
+        <div class="community-card">
+          <div class="community-icon">🩸</div>
+          <h3 class="community-title">Blood Donation Drives</h3>
+          <p class="community-desc">Annual blood donation camps collecting over 500+ units for local hospital blood banks in Kolhapur.</p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="community-card">
+          <div class="community-icon">🌱</div>
+          <h3 class="community-title">Tree Plantation Drive</h3>
+          <p class="community-desc">Planted 1,200+ native trees across Kolhapur district to enhance urban green cover and sustainability.</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="community-card">
+          <div class="community-icon">🍲</div>
+          <h3 class="community-title">Food Distribution</h3>
+          <p class="community-desc">Providing fresh nutritious meals and grain kits to underprivileged families during festival seasons.</p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="community-card">
+          <div class="community-icon">📚</div>
+          <h3 class="community-title">Educational Support</h3>
+          <p class="community-desc">Distributing free notebooks, bags, and scholarship support to deserving local school students.</p>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="community-card">
+          <div class="community-icon">🧹</div>
+          <h3 class="community-title">Community Clean-Up</h3>
+          <p class="community-desc">Post-event zero-waste cleanup drives to restore public grounds and maintain city cleanliness.</p>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="community-card">
+          <div class="community-icon">⚽</div>
+          <h3 class="community-title">Youth Sports Coaching</h3>
+          <p class="community-desc">Year-round fitness, gymnastics, and athletic conditioning sessions for young aspiring Govindas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Sponsors & Partners Section
+       ========================================================================== -->
+  <section class="section-padding" id="sponsors" style="background-color: var(--bg-surface);">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">Corporate & Civic Supporters</div>
+        <h2 class="section-title">Our Partners</h2>
+        <p class="section-subtitle">We are grateful to our esteemed partners who share our commitment to Maharashtrian heritage and youth sports.</p>
+      </div>
+
+      <!-- Title Sponsor -->
+      <div class="sponsor-group">
+        <div class="sponsor-group-title">Title Sponsor</div>
+        <div class="sponsors-flex">
+          <div class="sponsor-wordmark" style="font-size: 1.6rem; color: var(--text-primary); border-color: var(--saffron-border);">
+            MAHAVIRA INFRASTRUCTURE
+          </div>
+        </div>
+      </div>
+
+      <!-- Gold Partners -->
+      <div class="sponsor-group">
+        <div class="sponsor-group-title">Gold Partners</div>
+        <div class="sponsors-flex">
+          <div class="sponsor-wordmark">KOLHAPUR STEEL CORP</div>
+          <div class="sponsor-wordmark">MAHARASHTRA BANK</div>
+          <div class="sponsor-wordmark">SAHYADRI MOTORS</div>
+        </div>
+      </div>
+
+      <!-- Community Partners -->
+      <div class="sponsor-group" style="margin-bottom: 0;">
+        <div class="sponsor-group-title">Community Partners</div>
+        <div class="sponsors-flex">
+          <div class="sponsor-wordmark">KOLHAPUR HEALTH FOUNDATION</div>
+          <div class="sponsor-wordmark">YUVA SHAKTI CLUB</div>
+          <div class="sponsor-wordmark">GREEN MAHARASHTRA</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Join the Mandal CTA Banner
+       ========================================================================== -->
+  <section class="container">
+    <div class="cta-section">
+      <div class="cta-content">
+        <h2 class="cta-title">Be Part of Something Bigger</h2>
+        <p class="cta-desc">
+          Whether you're a Govinda, volunteer, sponsor or supporter, there's a place for you in our celebration.
+        </p>
+        <div class="cta-buttons">
+          <button class="btn btn-primary btn-lg trigger-join-modal" data-role="Govinda">
+            Register as Govinda
+          </button>
+          <button class="btn btn-secondary btn-lg trigger-join-modal" data-role="Volunteer">
+            Become a Volunteer
+          </button>
+          <button class="btn btn-outline btn-lg trigger-join-modal" style="color:#FFFFFF; border-color:rgba(255,255,255,0.3);" data-role="Sponsor">
+            Become a Sponsor
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Contact Section & Form
+       ========================================================================== -->
+  <section class="section-padding" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">Get in Touch</div>
+        <h2 class="section-title">Contact Our Mandal</h2>
+        <p class="section-subtitle">Have questions about pathak registrations, event schedules, or sponsorship opportunities? Send us a message.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Contact Info Card -->
+        <div class="contact-info-card">
+          <h3 style="font-size:1.35rem; font-weight:700; color:var(--text-primary); margin-bottom:1.5rem;">
+            Shree Govinda Dahi Handi Mandal
+          </h3>
+
+          <div class="contact-detail-item">
+            <div class="contact-detail-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <div class="contact-detail-text">
+              <h4>Headquarters Location</h4>
+              <p>Bindu Chowk, Rajarampuri, Kolhapur, Maharashtra 416008</p>
+            </div>
+          </div>
+
+          <div class="contact-detail-item">
+            <div class="contact-detail-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+            </div>
+            <div class="contact-detail-text">
+              <h4>Phone Support</h4>
+              <p>+91 98230 45678 / +91 98900 12345</p>
+            </div>
+          </div>
+
+          <div class="contact-detail-item">
+            <div class="contact-detail-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </div>
+            <div class="contact-detail-text">
+              <h4>Official Email</h4>
+              <p><a href="mailto:contact@shreegovindamandal.org" style="color:var(--saffron-primary); font-weight:600;">contact@shreegovindamandal.org</a></p>
+            </div>
+          </div>
+
+          <h4 style="font-size:0.875rem; font-weight:700; color:var(--text-primary); margin-top:2rem; margin-bottom:0.75rem;">
+            Follow Our Mandal
+          </h4>
+          <div class="social-links">
+            <a href="https://instagram.com" target="_blank" class="social-icon-btn" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a href="https://facebook.com" target="_blank" class="social-icon-btn" aria-label="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+              </svg>
+            </a>
+            <a href="https://youtube.com" target="_blank" class="social-icon-btn" aria-label="YouTube">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
+                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Interactive Contact Form -->
+        <div class="contact-form-card">
+          <form id="mainContactForm">
+            <div class="form-group">
+              <label class="form-label" for="contactName">Your Name</label>
+              <input type="text" id="contactName" class="form-input" placeholder="e.g. Vikram Patil" required>
+            </div>
+
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:1rem;">
+              <div class="form-group">
+                <label class="form-label" for="contactPhone">Phone Number</label>
+                <input type="tel" id="contactPhone" class="form-input" placeholder="+91 98230 00000" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="contactEmail">Email Address</label>
+                <input type="email" id="contactEmail" class="form-input" placeholder="name@example.com" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="contactSubject">Subject / Inquiry Type</label>
+              <select id="contactSubject" class="form-select">
+                <option value="pathak">Govinda Pathak Registration</option>
+                <option value="volunteer">Volunteer Inquiry</option>
+                <option value="sponsor">Sponsorship & Partnership</option>
+                <option value="general">General Question</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="contactMessage">Message</label>
+              <textarea id="contactMessage" class="form-textarea" placeholder="How can our Mandal team assist you?" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg" style="width:100%; margin-top:0.5rem;" id="btnSendMessage">
+              Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Footer Component
+       ========================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand Col -->
+        <div class="footer-brand">
+          <div class="brand-logo" style="color:#FFFFFF;">
+            <div class="brand-logo-icon" style="background:#1E293B; border-color:rgba(255,255,255,0.1); color:#FDBA74;">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2C9 2 7 3.5 7 5.5C7 6.2 7.4 6.8 8 7.3C5.5 8.5 4 10.8 4 14C4 18.4 7.6 22 12 22C16.4 22 20 18.4 20 14C20 10.8 18.5 8.5 16 7.3C16.6 6.8 17 6.2 17 5.5C17 3.5 15 2 12 2Z"></path>
+              </svg>
+            </div>
+            <span class="brand-name">Shree Govinda Mandal</span>
+          </div>
+          <p>
+            Keeping the spirit of Maharashtra alive through tradition, teamwork and community since 2016.
+          </p>
+        </div>
+
+        <!-- Links 1 -->
+        <div>
+          <h4 class="footer-col-title">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="#hero" class="footer-link">Home</a></li>
+            <li><a href="#about" class="footer-link">About Us</a></li>
+            <li><a href="#experience" class="footer-link">Dahi Handi</a></li>
+            <li><a href="#live-event" class="footer-link">Live Event</a></li>
+          </ul>
+        </div>
+
+        <!-- Links 2 -->
+        <div>
+          <h4 class="footer-col-title">Community</h4>
+          <ul class="footer-links">
+            <li><a href="#teams" class="footer-link">Govinda Pathaks</a></li>
+            <li><a href="#gallery" class="footer-link">Photo Gallery</a></li>
+            <li><a href="#social-work" class="footer-link">Social Work</a></li>
+            <li><a href="#sponsors" class="footer-link">Our Sponsors</a></li>
+          </ul>
+        </div>
+
+        <!-- Links 3 -->
+        <div>
+          <h4 class="footer-col-title">Join Us</h4>
+          <ul class="footer-links">
+            <li><a href="#contact" class="footer-link">Contact Office</a></li>
+            <li><a href="#" class="footer-link trigger-join-modal" data-role="Govinda">Register Pathak</a></li>
+            <li><a href="#" class="footer-link trigger-join-modal" data-role="Volunteer">Volunteer Drive</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <div>
+          © 2026 Shree Govinda Dahi Handi Mandal. All rights reserved.
+        </div>
+        <div class="footer-pride">
+          Made with pride in Maharashtra.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       "Join Our Mandal" Interactive Registration Modal Window
+       ========================================================================== -->
+  <div class="modal" id="joinModal">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 class="modal-title">Join Shree Govinda Mandal</h3>
+        <button class="modal-close" id="joinModalClose">&times;</button>
+      </div>
+
+      <div class="modal-body">
+        <!-- Role Switcher Tabs -->
+        <div class="modal-tabs">
+          <div class="modal-tab active" data-role-tab="Govinda">Register as Govinda</div>
+          <div class="modal-tab" data-role-tab="Volunteer">Become a Volunteer</div>
+          <div class="modal-tab" data-role-tab="Sponsor">Become a Sponsor</div>
+        </div>
+
+        <form id="joinModalForm">
+          <input type="hidden" id="modalRoleInput" value="Govinda">
+
+          <div class="form-group">
+            <label class="form-label" for="modalName">Full Name / Team Lead Name</label>
+            <input type="text" id="modalName" class="form-input" placeholder="e.g. Ramesh Deshmukh" required>
+          </div>
+
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:1rem;">
+            <div class="form-group">
+              <label class="form-label" for="modalPhone">Mobile Number</label>
+              <input type="tel" id="modalPhone" class="form-input" placeholder="+91 98230 00000" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="modalCity">City / Area</label>
+              <input type="text" id="modalCity" class="form-input" placeholder="e.g. Rajarampuri, Kolhapur" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="modalNote">Additional Information / Team Size</label>
+            <textarea id="modalNote" class="form-textarea" style="min-height:90px;" placeholder="Tell us about your Govinda team or interest..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg" style="width:100%;">
+            Submit Registration
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
